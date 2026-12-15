@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "sass": "^1.99.0",
-    "sass-loader": "^10.5.2",
+    "sass-loader": "^17.1.1",
     "vuepress": "1.9.7",
     "webpack": "4.46.0"
   },
